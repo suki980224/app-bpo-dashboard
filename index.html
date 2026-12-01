@@ -73,6 +73,16 @@ td.big{font-size:16px;font-weight:700;color:#2f6fed}
 .cmp-tbl td.cmp-why{color:#6b7280;text-align:left;font-size:11.5px}
 .cmp-concl{font-size:12.5px;line-height:1.75;color:#7c2d12;background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:11px 13px;margin-top:12px}
 .cmp-concl b{color:#9a3412}
+
+.rep-tbl{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+.rep-tbl th,.rep-tbl td{border:1px solid #e2e8f0;padding:5px 8px;vertical-align:top}
+.rep-tbl thead th{background:#1f2937;color:#fff;font-size:13px;padding:6px 8px;text-align:left}
+.rep-tbl td.ph{white-space:nowrap;font-variant-numeric:tabular-nums;color:#1f2937}
+.rep-tbl td.n{text-align:center;font-weight:700;color:#b91c1c;font-size:15px}
+.rep-tbl td.n.one{color:#6b7280;font-weight:600}
+.rep-tbl td.det{color:#475569;line-height:1.7}
+.rep-tbl tr.odd{background:#f8fafc}
+.rep-tbl .sm{color:#94a3b8;font-size:12px}
 </style>
 </head>
 <body>
@@ -2095,6 +2105,41 @@ render('all');
 <div class="val">差评率 5.4%（已评3099）</div>
 </div>
 <div class="note warn">⚠️ <b>关联结论</b>：有排队的会话差评率 <b>10.2%</b>，约为无排队（5.4%）的 <b>2 倍</b>。这是本次数据里最稳的一项关联——<b>让用户等，体验就差</b>。结合排队率仅 3.3%，当前未恶化，但一旦进线再涨、排队增多，满意度会先塌。建议：① 补齐"排队放弃量"数据以定硬阈值；② 把排班弹性向 19–20 点晚高峰倾斜，压住排队。</div>
+</div>
+
+
+<div class="card">
+<h2>⑩ 不满意用户 · 近30天重复进线明细（完整完结口径）</h2>
+<div class="note warn">口径：按<b>手机号</b>关联七鱼近30天（11/01~11/30）会话与 APP 会话明细；<b>一次完整完结</b>＝有效人工会话且有实质问答（纯排队/欢迎语/图片不计，用户中途离开未回复不计）；<b>重复进线</b>＝完整完结 ≥2 次。数据源：七鱼历史缓存(至11/20) + APP会话导出(11/23~11/29)，覆盖率 23/23 差评用户。</div>
+<table class="rep-tbl">
+<thead><tr><th>手机号</th><th>差评时间</th><th>接待客服</th><th>完整完结进线</th><th>各次会话内容（时间 · 归纳）</th></tr></thead>
+<tbody>
+<tr class=""><td class="ph">18617117245</td><td class="ph">2026-11-26 21:02</td><td class="ph">冉静</td><td class="n">9</td><td class="det">11-10 16:05　喂食器问题<br>11-13 13:27　其他问题<br>11-26 20:47　喂食器猫进食了不显示<br>11-26 21:02　喂食器问题<br>11-26 21:30　喂食器问题<br>11-27 16:25　喂食器问题<br>11-28 12:04　猫砂盆问题<br>11-28 12:22　猫砂盆问题<br>11-28 12:44　猫砂盆问题</td></tr>
+<tr class="odd"><td class="ph">13549947009</td><td class="ph">2026-11-27 15:47</td><td class="ph">邓姗姗</td><td class="n">6</td><td class="det">11-23 17:17　问题：设备离线了怎么办?<br>11-24 09:04　这个估计要返厂维修<br>11-24 16:54　亲亲打开APP-点击胖宝猫砂盆-点击右上角设置-点击更多设置-点击红外感应校准，给机器校准下。<br>11-25 09:37　猫砂盆问题<br>11-25 10:17　亲亲 机器待机时长按模式切换键 5 秒，听到 &quot;嘀&quot;1 声放开，等 30s-1 分钟异常指示灯开始闪烁后放入 <br>11-27 15:47　问题：设备离线了怎么办?</td></tr>
+<tr class=""><td class="ph">18264071020</td><td class="ph">2026-11-27 13:59</td><td class="ph">邓姗姗</td><td class="n">4</td><td class="det">11-26 14:46　猫砂盆问题<br>11-26 15:37　猫砂盆问题<br>11-27 12:17　猫砂盆问题<br>11-27 13:59　猫砂盆问题</td></tr>
+<tr class="odd"><td class="ph">18785508121</td><td class="ph">2026-11-25 21:08</td><td class="ph">邓姗姗</td><td class="n">4</td><td class="det">11-25 19:58　我的猫砂盆，感觉铺不平<br>11-25 20:29　转完这样子确定是电机的问题吧<br>11-25 21:08　猫砂盆没法清空猫砂<br>11-25 21:32　请问怎么投诉你们质量问题</td></tr>
+<tr class=""><td class="ph">15279320875</td><td class="ph">2026-11-29 22:54</td><td class="ph">毛倩</td><td class="n">3</td><td class="det">11-29 21:49　喂食器问题<br>11-29 22:37　问题：人工<br>11-29 22:54　问题：人工</td></tr>
+<tr class="odd"><td class="ph">17560617968</td><td class="ph">2026-11-24 09:01</td><td class="ph">冉静</td><td class="n">3</td><td class="det">11-24 09:01　问题：猫砂盆不转了怎么办?<br>11-24 17:19　问题：猫砂盆不转了怎么办?<br>11-26 14:53　猫砂盆问题</td></tr>
+<tr class=""><td class="ph">624841336</td><td class="ph">2026-11-25 17:43</td><td class="ph">黄丹</td><td class="n">3</td><td class="det">11-14 17:37　猫砂盆问题<br>11-14 17:38　猫砂盆问题<br>11-25 17:43　猫砂盆问题</td></tr>
+<tr class="odd"><td class="ph">17783236002</td><td class="ph">2026-11-23 20:21</td><td class="ph">毛倩</td><td class="n">3</td><td class="det">11-01 09:32　猫砂盆问题<br>11-03 17:16　hello<br>11-23 20:21　才花钱换的</td></tr>
+<tr class=""><td class="ph">13476059840</td><td class="ph">2026-11-29 16:16</td><td class="ph">杨倩</td><td class="n">2</td><td class="det">11-29 16:04　【联网教程】CATLINK小白智能猫砂盆】<br>11-29 16:16　断电重启后还是无法配网成功吗 亲</td></tr>
+<tr class="odd"><td class="ph">18260995826</td><td class="ph">2026-11-28 15:25</td><td class="ph">王科登</td><td class="n">2</td><td class="det">11-28 15:25　我换了一个wifi为什么就连不上了<br>11-29 14:55　喂食器问题</td></tr>
+<tr class=""><td class="ph">19964239204</td><td class="ph">2026-11-28 14:07</td><td class="ph">黄丹</td><td class="n">2</td><td class="det">11-28 14:07　这台胖宝它球仓运作到一半就不动了，一直滴滴作响<br>11-28 16:07　非常抱歉，给您添麻烦了，我已经看到您反馈的问题了，您不用担心，客服一定尽力协助您</td></tr>
+<tr class="odd"><td class="ph">13047670621</td><td class="ph">2026-11-26 23:37</td><td class="ph">程浩轩</td><td class="n">2</td><td class="det">11-07 14:31　用户：2026-11-07 14:29:12 问题：猫砂盆老是出现红色感叹号 用户：2026-11-07 14:29:2<br>11-26 23:37　猫砂盆问题</td></tr>
+<tr class=""><td class="ph">15504576889</td><td class="ph">2026-11-25 20:26</td><td class="ph">彭星豪</td><td class="n">2</td><td class="det">11-25 20:07　猫砂盆问题<br>11-25 20:26　猫砂盆问题</td></tr>
+<tr class="odd"><td class="ph">13281027723</td><td class="ph">2026-11-29 23:07</td><td class="ph">毛倩</td><td class="n one">1</td><td class="det">11-29 23:07　猫砂盆问题</td></tr>
+<tr class=""><td class="ph">18929001611</td><td class="ph">2026-11-29 09:27</td><td class="ph">王科登</td><td class="n one">1</td><td class="det">11-29 09:27　问题：人工客服</td></tr>
+<tr class="odd"><td class="ph">13025285815</td><td class="ph">2026-11-28 20:11</td><td class="ph">黄丹</td><td class="n one">1</td><td class="det">11-28 20:11　猫砂盆问题</td></tr>
+<tr class=""><td class="ph">17712908886</td><td class="ph">2026-11-28 13:26</td><td class="ph">黄丹</td><td class="n one">1</td><td class="det">11-28 13:26　猫砂盆问题</td></tr>
+<tr class="odd"><td class="ph">13426338255</td><td class="ph">2026-11-27 23:25</td><td class="ph">程浩轩</td><td class="n one">1</td><td class="det">11-27 23:25　喂食器问题</td></tr>
+<tr class=""><td class="ph">13658480306</td><td class="ph">2026-11-27 19:31</td><td class="ph">杨倩</td><td class="n one">1</td><td class="det">11-27 19:31　怎么设置时间</td></tr>
+<tr class="odd"><td class="ph">17761213781</td><td class="ph">2026-11-26 11:12</td><td class="ph">黄浩</td><td class="n one">1</td><td class="det">11-26 11:12　辛苦您这边再拍一下商品故障的视频（含指示灯在内）,客服这边帮您看下</td></tr>
+<tr class=""><td class="ph">15041081713</td><td class="ph">2026-11-25 21:10</td><td class="ph">邓姗姗</td><td class="n one">1</td><td class="det">11-25 21:10　我就是问一下你们怎么回收</td></tr>
+<tr class="odd"><td class="ph">19153884171</td><td class="ph">2026-11-24 19:28</td><td class="ph">冉静</td><td class="n one">1</td><td class="det">11-24 19:28　其他设备/其他问题</td></tr>
+<tr class=""><td class="ph">19336760445</td><td class="ph">2026-11-23 18:55</td><td class="ph">冉静</td><td class="n one">1</td><td class="det">11-23 18:55　猫砂盆问题</td></tr>
+</tbody>
+</table>
+<div class="note">共 <b>23</b> 个差评用户，其中 <b>13</b> 个为重复进线（≥2次完整完结）。重复进线用户的问题多集中在同一故障反复报修（如喂食器不显示、设备离线、猫砂盆清空失败），是"修不好就再来"的直接证据。</div>
 </div>
 
 </div>
