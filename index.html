@@ -56,10 +56,6 @@ td.big{font-size:16px;font-weight:700;color:#2f6fed}
 .hc-none{font-size:13px;color:#cbd5e1}
 
 /* 负荷热力 · 左原表 / 右完整改后对比（局部并排，不影响其他板块） */
-.loadcmp-scroll{overflow-x:auto;padding-bottom:8px;margin-bottom:2px}
-.loadcmp{display:flex;gap:20px;align-items:flex-start;width:max-content;min-width:100%}
-.loadcmp>.lcol,.loadcmp>.rcol{flex:0 0 auto;width:872px}
-.loadcmp .hm{margin-bottom:8px}
 .cmp-h{font-size:15px;font-weight:700;color:#c2410c;margin:4px 0 8px}
 .cmp-note{font-size:12.5px;line-height:1.7;color:#7c2d12;background:#fff7ed;border:1px solid #fed7aa;border-radius:6px;padding:9px 12px;margin-bottom:12px}
 .cmp-note b{color:#9a3412}
@@ -525,10 +521,7 @@ td.big{font-size:16px;font-weight:700;color:#2f6fed}
 <div class="legend">口径：<b>按每周自己的均值</b>判断颜色深浅——每格 = 该时段会话 ÷ 该周 15 小时均值。<span style="color:#0c447c">蓝色格 = 高于该周均值</span>（只标这些），蓝色越深＝超出越多；<span style="color:#6b7280">灰格 = 低于/等于均值，不标识</span>。最右「周均值」列保留各周绝对量级，跨周比总量看这列，周内比时段看颜色。</div>
 <div style="height:14px">
 </div>
-<div class="loadcmp-scroll">
-<div class="loadcmp">
-<div class="lcol">
-<h3 style="font-size:15px;margin:4px 0 8px">辅助：负荷热力（每人每小时要接的会话数）· 按周均值归一　<span style="color:#9ca3af;font-weight:400">原表 · 9 周</span></h3>
+<h3 style="font-size:15px;margin:4px 0 8px">辅助：负荷热力（每人每小时要接的会话数）· 按周均值归一</h3>
 <div class="hm">
 <div class="hmrow hmhead">
 <div class="hmcell lbl">周\小时</div>
@@ -760,200 +753,7 @@ td.big{font-size:16px;font-weight:700;color:#2f6fed}
 </div>
 </div>
 <div class="legend">口径：<b>按每周自己的均值</b>判断颜色深浅——每格 = 该周该时段负荷 ÷ 该周 15 小时均值负荷。<span style="color:#993c1d">橙红格 = 高于该周均值</span>（只标这些），颜色越深＝超出越多；<span style="color:#6b7280">灰格 = 低于/等于均值，不标识</span>。最右「周均值」列保留各周负荷绝对量级，跨周比总量看这列，周内比时段看颜色。格中数字仍是<b>平均每个在岗客服 1 小时要接的会话数</b>（该时段日均会话 ÷ 在岗人数）。</div>
-</div>
 
-<div class="rcol">
-<h3 style="font-size:15px;margin:4px 0 8px">辅助：负荷热力（每人每小时要接的会话数）· 按周均值归一　<span style="color:#c2410c;font-weight:700">改后推演 · 前 8 周</span></h3>
-<div class="hm">
-<div class="hmrow hmhead">
-<div class="hmcell lbl">周\小时</div>
-<div class="hmcell h">9</div>
-<div class="hmcell h">10</div>
-<div class="hmcell h">11</div>
-<div class="hmcell h">12</div>
-<div class="hmcell h">13</div>
-<div class="hmcell h">14</div>
-<div class="hmcell h">15</div>
-<div class="hmcell h">16</div>
-<div class="hmcell h">17</div>
-<div class="hmcell h">18</div>
-<div class="hmcell h">19</div>
-<div class="hmcell h">20</div>
-<div class="hmcell h">21</div>
-<div class="hmcell h">22</div>
-<div class="hmcell h">23</div>
-<div class="hmcell h" style="width:76px;background:#fdeee7;color:#993c1d">周均值</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">09-14~09-20</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">10.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">9.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">11.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.4</div>
-<div class="hmcell v" style="background:hsl(16,70%,57%);color:#ffffff;text-shadow:none">16.7</div>
-<div class="hmcell v" style="background:hsl(16,75%,50%);color:#ffffff;text-shadow:none">18.6</div>
-<div class="hmcell v" style="background:hsl(16,59%,73%);color:#1f2937;text-shadow:none">12.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">9.8</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.3</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">9.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">10.2</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.5</div>
-<div class="hmcell v" style="background:hsl(16,61%,69%);color:#1f2937;text-shadow:none">13.4</div>
-<div class="hmcell v" style="background:hsl(16,57%,76%);color:#1f2937;text-shadow:none">11.7</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">11.1</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">09-21~09-27</div>
-<div class="hmcell v" style="background:hsl(16,56%,76%);color:#1f2937;text-shadow:none">13.8</div>
-<div class="hmcell v" style="background:hsl(16,56%,77%);color:#1f2937;text-shadow:none">13.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">13.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">10.6</div>
-<div class="hmcell v" style="background:hsl(16,70%,57%);color:#ffffff;text-shadow:none">19.9</div>
-<div class="hmcell v" style="background:hsl(16,65%,64%);color:#1f2937;text-shadow:none">17.8</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">10.2</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">11.2</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">11.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.6</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">11.3</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">9.8</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">11.8</div>
-<div class="hmcell v" style="background:hsl(16,75%,50%);color:#ffffff;text-shadow:none">22.1</div>
-<div class="hmcell v" style="background:hsl(16,57%,76%);color:#1f2937;text-shadow:none">14.0</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">13.3</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">09-28~10-04</div>
-<div class="hmcell v" style="background:hsl(16,64%,65%);color:#1f2937;text-shadow:none">18.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">13.4</div>
-<div class="hmcell v" style="background:hsl(16,59%,72%);color:#1f2937;text-shadow:none">16.3</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">10.3</div>
-<div class="hmcell v" style="background:hsl(16,67%,62%);color:#1f2937;text-shadow:none">19.7</div>
-<div class="hmcell v" style="background:hsl(16,65%,64%);color:#1f2937;text-shadow:none">18.9</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">13.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">13.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">12.3</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">11.4</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">10.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">11.9</div>
-<div class="hmcell v" style="background:hsl(16,69%,59%);color:#ffffff;text-shadow:none">20.8</div>
-<div class="hmcell v" style="background:hsl(16,55%,78%);color:#1f2937;text-shadow:none">14.4</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">14.2</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">10-05~10-11</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.2</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.8</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">6.8</div>
-<div class="hmcell v" style="background:hsl(16,62%,68%);color:#1f2937;text-shadow:none">12.2</div>
-<div class="hmcell v" style="background:hsl(16,63%,66%);color:#1f2937;text-shadow:none">12.5</div>
-<div class="hmcell v" style="background:hsl(16,55%,78%);color:#1f2937;text-shadow:none">9.9</div>
-<div class="hmcell v" style="background:hsl(16,59%,72%);color:#1f2937;text-shadow:none">11.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.4</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.4</div>
-<div class="hmcell v" style="background:hsl(16,81%,42%);color:#ffffff;text-shadow:none">18.2</div>
-<div class="hmcell v" style="background:hsl(16,62%,69%);color:#1f2937;text-shadow:none">12.0</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">9.8</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">10-12~10-18</div>
-<div class="hmcell v" style="background:hsl(16,63%,67%);color:#1f2937;text-shadow:none">13.9</div>
-<div class="hmcell v" style="background:hsl(16,58%,74%);color:#1f2937;text-shadow:none">12.0</div>
-<div class="hmcell v" style="background:hsl(16,63%,66%);color:#1f2937;text-shadow:none">14.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">10.0</div>
-<div class="hmcell v" style="background:hsl(16,59%,73%);color:#1f2937;text-shadow:none">12.4</div>
-<div class="hmcell v" style="background:hsl(16,62%,69%);color:#1f2937;text-shadow:none">13.4</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">9.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.6</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.4</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.4</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">6.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.9</div>
-<div class="hmcell v" style="background:hsl(16,77%,48%);color:#ffffff;text-shadow:none">18.9</div>
-<div class="hmcell v" style="background:hsl(16,62%,68%);color:#1f2937;text-shadow:none">13.7</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">11.0</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">10-19~10-25</div>
-<div class="hmcell v" style="background:hsl(16,56%,76%);color:#1f2937;text-shadow:none">10.2</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">9.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.3</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.3</div>
-<div class="hmcell v" style="background:hsl(16,56%,77%);color:#1f2937;text-shadow:none">10.0</div>
-<div class="hmcell v" style="background:hsl(16,57%,75%);color:#1f2937;text-shadow:none">10.4</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.0</div>
-<div class="hmcell v" style="background:hsl(16,55%,77%);color:#1f2937;text-shadow:none">9.9</div>
-<div class="hmcell v" style="background:hsl(16,59%,72%);color:#1f2937;text-shadow:none">11.2</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.5</div>
-<div class="hmcell v" style="background:hsl(16,55%,77%);color:#1f2937;text-shadow:none">9.9</div>
-<div class="hmcell v" style="background:hsl(16,80%,43%);color:#ffffff;text-shadow:none">17.9</div>
-<div class="hmcell v" style="background:hsl(16,61%,70%);color:#1f2937;text-shadow:none">11.7</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">9.8</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">10-26~11-01</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.1</div>
-<div class="hmcell v" style="background:hsl(16,70%,57%);color:#ffffff;text-shadow:none">14.1</div>
-<div class="hmcell v" style="background:hsl(16,66%,62%);color:#1f2937;text-shadow:none">13.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.8</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.3</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">9.3</div>
-<div class="hmcell v" style="background:hsl(16,56%,77%);color:#1f2937;text-shadow:none">9.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.5</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.1</div>
-<div class="hmcell v" style="background:hsl(16,68%,59%);color:#1f2937;text-shadow:none">13.7</div>
-<div class="hmcell v" style="background:hsl(16,59%,73%);color:#1f2937;text-shadow:none">10.6</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">9.5</div>
-</div>
-<div class="hmrow">
-<div class="hmcell lbl">11-02~11-08</div>
-<div class="hmcell v" style="background:hsl(16,56%,77%);color:#1f2937;text-shadow:none">9.4</div>
-<div class="hmcell v" style="background:hsl(16,58%,73%);color:#1f2937;text-shadow:none">10.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">6.8</div>
-<div class="hmcell v" style="background:hsl(16,61%,69%);color:#1f2937;text-shadow:none">11.0</div>
-<div class="hmcell v" style="background:hsl(16,62%,68%);color:#1f2937;text-shadow:none">11.3</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.6</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.4</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">6.9</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.0</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">8.1</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">6.7</div>
-<div class="hmcell v" style="background:#eef1f5;color:#6b7280;text-shadow:none">7.6</div>
-<div class="hmcell v" style="background:hsl(16,73%,52%);color:#ffffff;text-shadow:none">14.7</div>
-<div class="hmcell v" style="background:hsl(16,60%,72%);color:#1f2937;text-shadow:none">10.5</div>
-<div class="hmcell v" style="width:76px;background:#fbe3d6;color:#993c1d;font-weight:700;text-shadow:none">9.1</div>
-</div>
-</div>
-<div class="legend">口径：与左栏原表完全一致——每格 = 该时段日均会话 ÷ 在岗客服数；<b>按每周自己的均值</b>判断颜色深浅，<span style="color:#993c1d">橙红格 = 高于该周均值（只标这些）</span>，颜色越深＝超出越多；<span style="color:#6b7280">灰格 = 低于/等于均值，不标识</span>。最右「周均值」列保留各周绝对量级，跨周比总量看这列，周内比时段看颜色。左右两栏共用同一色阶尺度，可直接比出变化。<br><b>本表为「不增加工时」版推演</b>：新人仅与别人<b>对调班次</b>（不换班次，9-10 人数不变）；<b>按最新决策放弃 13-14 加人，全部人力保 18-21 点负荷</b>——白班 `9-18` 尾段后移为 `9-13,17-22` 补 18-21、中班 `12-21` 后移为 `13-22` 补 21、晚段 `20-24` 前提为 `19-23` 补 19。因总工时守恒，补人来源是 <b>12 点（负荷 6.7 最低）、13-16 点（差评不多）与 23 点（6.1）</b>；<b>22 点人数保持不动</b>。逐时结果：18/20 +0.57、19 +0.86、21 +1.00 人/天；13-16 −0.57、12 −0.43、23 −0.29。<b>18-21 平均负荷 10.84 → 8.94（−1.90，四小时全降）</b>；代价是 13-14 负荷约 +2.9（差评不多，按本次决策不再为其加人）、23 点 +1.7。<b>第 9 周数据不全，本表不做</b>。</div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div>
-</div>
 <div style="height:14px">
 </div>
 <h3 style="font-size:15px;margin:4px 0 8px">排队量热力（周 × 小时）· 排上了 = 有效会话+有排队，共 1012 条</h3>
